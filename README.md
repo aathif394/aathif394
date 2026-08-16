@@ -1,85 +1,36 @@
-<div align="center">
+# Aathif Naseer
 
-# AATHIF NASEER
-### `DATA & AI ENGINEER  ·  CHENNAI`
+Data & AI engineer, Chennai. Building ETL pipelines, RAG systems, and full-stack SaaS since 2022 — first as an intern, now shipping products in production.
 
-![kicker](https://img.shields.io/badge/-DATA%20ENGINEERING-101010?style=flat-square)
-![kicker](https://img.shields.io/badge/-AI%20AGENTS-1F2BFF?style=flat-square)
-![kicker](https://img.shields.io/badge/-SOFTWARE-101010?style=flat-square)
-![kicker](https://img.shields.io/badge/-CONSULTING-1F2BFF?style=flat-square)
+Databricks Certified Data Engineer Associate. B.Tech AI & Data Science, Crescent University (2026).
 
-</div>
+## Stack
 
-<br>
+`Databricks` `PySpark` `Polars` `Delta Lake` `PostgreSQL` `Rust` — data
+`pydantic-ai` `CrewAI` `LlamaIndex` `RAG` `pgvector` `XGBoost` — ML/agents
+`FastAPI` `Django REST` `Supabase` — backend
+`React` `TypeScript` `Next.js` `Tailwind` — frontend
+`AWS` `Cloudflare` `Docker` `Fly.io` — infra
 
-> ### You're paying people to do what a system should be doing.
-> That's what I build. Data that moves itself between systems, agents that decide
-> instead of drafting, and software people don't complain about using.
+## Projects
 
-<div align="center">
+**[gen-d](https://github.com/aathif394/gen-d)** — schema-driven synthetic data generator, Rust. Point it at a schema, get a staging DB that behaves like production. Parallel generation, referential integrity kept intact.
 
-[**Tell me what's broken →**](mailto:aathif394@gmail.com)&nbsp;&nbsp;&nbsp;[Full portfolio + case studies](https://aathif-naseer.pages.dev)&nbsp;&nbsp;&nbsp;[Résumé](https://aathif-naseer.pages.dev/assets/aathif-naseer-resume.pdf)
+**[aljamia-exam](https://github.com/aathif394/aljamia-exam)** — proctored exam platform, FastAPI + React. Ran 1000 concurrent candidates across centres. Per-student question shuffling, invisible watermarking, live invigilator dashboard over WebSockets.
 
-</div>
+**[AskBI](https://github.com/aathif394/AskBI)** — text-to-SQL + chart generation on top of OpenAI + LIDA.
 
-<br>
+**[actix-crud](https://github.com/aathif394/actix-crud)** — Actix + Diesel + Postgres reference API.
 
-## `01 / WHAT I DO`
+**[iqra](https://github.com/aathif394/iqra)** — Quran memorization app, spaced repetition + speech feedback. WIP.
 
-| | |
-|---|---|
-| **AI & agents** | The AI does the task. CrewAI, LangGraph, pydantic-ai, LlamaIndex, RAG pipelines, pgvector, hybrid retrieval, reranking, local LLMs, LoRA fine-tuning. |
-| **Data engineering** | Your data in one place, correct, without anyone copy-pasting. Databricks, PySpark, Polars, Delta Lake, ETL/ELT, incremental loads, PostgreSQL, XGBoost, LightGBM, Rust. |
-| **Product & apps** | Software you can't wait to use daily. React, TypeScript, Next.js, Tailwind, FastAPI, Django REST, Supabase, WebSockets. |
-| **Ship & run** | Tested and deployed. AWS, Cloudflare Workers, Vercel, Docker, Fly.io, multi-tenancy, row-level security, RBAC, audit logging. |
+Client work (multi-tenant SaaS platform, LMS, members network platform) is closed-source — details on the [portfolio](https://aathif-naseer.pages.dev).
 
-<br>
+## Experience
 
-## `02 / BY THE NUMBERS`
+- **WizSystems** (remote, NJ) — Data Engineering Intern, twice (Oct 2022–Apr 2023, Apr–Jun 2025). Incremental ETL in Polars/FastAPI into S3, Django REST config APIs, PySpark orchestration.
+- **Ideassion Technology Solutions** (Chennai) — ML Intern, Jul–Aug 2024. Enterprise RAG over PDF corpora, hybrid retrieval, reranking.
 
-<div align="center">
+## Elsewhere
 
-| 1000+ | 100K+ | 4 | 3 |
-|:---:|:---:|:---:|:---:|
-| students per exam, across centres | rows/table filling staging with realistic data | live products in production | multi-tenant platforms, isolated at the database |
-
-</div>
-
-<br>
-
-## `03 / OPEN SOURCE`
-
-| Repo | Role | What it is |
-|---|:---:|---|
-| **[gen-d](https://github.com/aathif394/gen-d)** | Author · Rust | Point it at a schema you already have, it fills staging with data that behaves like production. Parallel generation, referentially consistent, keeps foreign keys honest. |
-| **[AskBI](https://github.com/aathif394/AskBI)** | Author · TypeScript | Ask in English, get validated SQL and a chart back. Multi-database query engine with live schema introspection. |
-| **[actix-crud](https://github.com/aathif394/actix-crud)** | Author · Rust | A small reference REST API — Actix, Diesel, Postgres — for anyone starting the same stack. |
-
-Client work — a multi-tenant data platform, a learning platform with live classes, a proctored exam system running 1000 concurrent candidates, a members network platform — is proprietary. Full write-ups are on the [portfolio](https://aathif-naseer.pages.dev/#proof).
-
-<br>
-
-## `04 / EXPERIENCE`
-
-| Role | Where | When |
-|---|---|---|
-| Data Engineering Intern | WizSystems (Remote / New Jersey, USA) | Apr 2025 – Jun 2025 |
-| Machine Learning Intern | Ideassion Technology Solutions (Chennai) | Jul 2024 – Aug 2024 |
-| Data Engineering Intern | WizSystems (Remote / New Jersey, USA) | Oct 2022 – Apr 2023 |
-
-**Databricks Certified Data Engineer Associate** · 2026
-**B.Tech, AI & Data Science** — Crescent University, Chennai · 2022–2026
-
-<br>
-
-## `05 / GET IN TOUCH`
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/EMAIL-101010?style=flat-square&logo=gmail&logoColor=white)](mailto:aathif394@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-1F2BFF?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aathifnaseer)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-101010?style=flat-square&logo=googlechrome&logoColor=white)](https://aathif-naseer.pages.dev)
-
-<sub>Chennai, India — remote, any timezone</sub>
-
-</div>
+[Portfolio](https://aathif-naseer.pages.dev) · [LinkedIn](https://linkedin.com/in/aathifnaseer) · aathif394@gmail.com
