@@ -1,4 +1,4 @@
-### Hi, I'm Aathif. I build AI systems that answer from a company's own data, and ship them to production.
+### Hi, I'm Aathif. I build AI systems and ship them to production.
 
 AI engineer in Chennai, India. CTO at [Liproshine](https://aathif-naseer.pages.dev), a software consultancy, where I build most of what we ship. **Open to AI engineering roles abroad and ready to relocate.**
 
